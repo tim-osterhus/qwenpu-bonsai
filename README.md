@@ -1,5 +1,7 @@
 # QwenPU in packed Bonsai and Qwen3.5
 
+A processor inside Bonsai and Qwen AI model files ran a tiny story program that printed “Once upon a” on an 8 GB graphics card.
+
 A RISC-V processor and vector unit execute through model weights in the same GGUF as a packed language model. The launcher loads the stories260K guest and relays the circuit’s selected actions through stock Prism’s multi-token prediction APIs. A pinned CPU reference verifies the resulting execution trace offline.
 
 Read [Preprint v1 and the pinned reproduction artifacts](https://research.millrace.ai/bonsai-qwenpu/).
